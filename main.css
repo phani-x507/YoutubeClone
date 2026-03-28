@@ -8,7 +8,7 @@
     --font-family_gsans: "Google Sans", sans-serif;
     --button-bg: rgba(59, 59, 59, 0.8);
     --button-color: white;
-    --button-hover-color: rgba(128, 128, 128, 0.669);
+    --button-hover-color: rgba(73, 73, 73, 0.669);
     --border-hide:transparent;
     --border-view:red;
 }
@@ -74,7 +74,7 @@ body {
 }
 
 .left>i:hover {
-    background-color: rgba(128, 128, 128, 0.669);
+    background-color:var(--button-hover-color);
     padding: 15px;
     border-radius: 50%;
 }
@@ -157,7 +157,11 @@ body {
 }
 
 .right>div:hover {
-    background-color: rgba(128, 128, 128, 0.669);
+     background-color:var(--button-hover-color);
+}
+.right>div:active{
+    background-color: white;
+    color: black;
 }
 
 .right>div>i {
@@ -185,10 +189,14 @@ body {
 
 .mainbody .main_left {
     margin-right: 10px;
-    width: 550px;
+    max-width: 550px;
+    min-width: 70px;
     overflow-y: scroll;
     overflow-x: hidden;
 
+}
+.main_left::-webkit-scrollbar {
+  display: none !important;
 }
 
 .sidebar1 {
@@ -209,7 +217,11 @@ body {
 }
 
 .sidebar1_inner:hover {
-    background-color: rgba(128, 128, 128, 0.669);
+     background-color:var(--button-hover-color);
+}
+.sidebar1_inner:focus{
+    background-color: white;
+    color: black;
 }
 
 .sidebar1_inner>i {
@@ -221,7 +233,8 @@ body {
 }
 
 .sidebar2{
-    min-width: 250px;
+    display: none;
+    width: 100%;
     z-index: 9999;
     padding-left: 10px;
 }
@@ -235,7 +248,8 @@ body {
     flex-direction: row;
     background-color: var(--bg-color);
     padding: 5px;
-}
+    width: 90%;
+} 
 .sidebar2 .sidebar1_inner>i {
     margin-right: 10px;
 }
@@ -245,11 +259,16 @@ body {
 .sidebar2 .sidebar1_inner:hover{
    background-color: var(--button-hover-color);
 }
+.sidebar2 .sidebar1_inner:focus{
+    background-color: white;
+    color: black;
+}
 .subs_inner{
     display: flex;
     align-items: center;
     padding: 5px;
     cursor: pointer;
+    width: 90%;
 
 }
 .subs_inner i {
@@ -263,6 +282,10 @@ body {
 .sidebar2 .subs_inner:hover{
     background-color: var(--button-hover-color);
     border-radius:10px ;
+}
+.sidebar2 .subs_inner:hover:focus{
+    background-color: white;
+    color: black;
 }
 
 .categories {}
@@ -279,8 +302,20 @@ body {
 }
 .categories button:hover{
     background-color: var(--button-hover-color);
+
+}
+.categories button:focus{
+    background-color: white;
+    color: black;
 }
 
+
+.main_right{
+    overflow-y: scroll;
+}
+.main_right::-webkit-scrollbar {
+  display: none !important;
+}
 .content {
     display: grid;
     grid-template-columns: auto auto auto;
@@ -294,6 +329,10 @@ body {
 }
 .card:hover{
     background-color: rgb(35, 35, 55);
+}
+.card.card:focus{
+    background-color: white;
+    color: black;
 }
 
 .card>img {

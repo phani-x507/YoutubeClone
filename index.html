@@ -13,7 +13,7 @@
 <body>
     <div class="navbar borders">
         <div class="left borders">
-            <i class="bi bi-list"></i>
+            <i onclick="toggle_sidebar2()" class="bi bi-list"></i>
             <img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png" alt="">
             <p class="borders">YOUTUBE <sup>IN</sup> </p>
         </div>
@@ -34,8 +34,8 @@
     </div>
 
     <div class="mainbody borders">
-        <div class="main_left borders">
-            <div class="sidebar1 hide_it">
+        <div id="main_left" class="main_left borders">
+            <div id="sidebar1" class="sidebar1">
                 <div class="sidebar1_inner">
                     <i class="bi bi-house-door-fill"></i>
                     <p>Home</p>
@@ -54,7 +54,7 @@
                     <p>Profile</p>
                 </div>
             </div>
-            <div class="sidebar2 borders">
+            <div id="sidebar2" class="sidebar2 borders">
                 <div class="sidebar1_inner">
                     <i class="bi bi-house-door-fill"></i>
                     <p>Home</p>
@@ -110,24 +110,24 @@
 
                 </div>
                 <div class="subs_inner">
-                   <i class="bi bi-music-note-list"></i>
+                    <i class="bi bi-music-note-list"></i>
                     <p>Playlist</p>
                 </div>
                 <div class="subs_inner">
-            <i class="bi bi-watch"></i>
+                    <i class="bi bi-watch"></i>
                     <p>Watch Later</p>
 
                 </div>
                 <div class="subs_inner">
-                   <i class="bi bi-hand-thumbs-up"></i>
+                    <i class="bi bi-hand-thumbs-up"></i>
                     <p>Liked Videos</p>
                 </div>
                 <div class="subs_inner">
-               <i class="bi bi-play-btn"></i>
+                    <i class="bi bi-play-btn"></i>
                     <p>Your Videos</p>
                 </div>
                 <div class="subs_inner">
-                   <i class="bi bi-download"></i>
+                    <i class="bi bi-download"></i>
                     <p>Downloads</p>
                 </div>
                 <div class="subs_inner">
@@ -255,5 +255,28 @@
     </div>
 
 </body>
+<script>
+    function toggle_sidebar2() {
+        sidebar1 = document.getElementById('sidebar1')
+        sidebar2 = document.getElementById('sidebar2')
+        mainLeft = document.getElementById('main_left')
+        if (sidebar2.style.display == 'none') {
+            mainLeft.style.width = '700px'
+            sidebar2.style.display = 'block'
+            sidebar1.style.display = 'none'
+
+        } else {
+            sidebar2.style.display = 'none'
+            mainLeft.style.width = '70px'
+            sidebar1.style.display = 'flex'
+
+        }
+
+    }
+
+
+
+
+</script>
 
 </html>
