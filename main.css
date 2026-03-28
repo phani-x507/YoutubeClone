@@ -1,0 +1,322 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --bg-color: black;
+    --text-color: white;
+    --font-family_noto: "Noto Sans", sans-serif;
+    --font-weight: 600;
+    --font-family_gsans: "Google Sans", sans-serif;
+    --button-bg: rgba(59, 59, 59, 0.8);
+    --button-color: white;
+    --button-hover-color: rgba(128, 128, 128, 0.669);
+    --border-hide:transparent;
+    --border-view:red;
+}
+
+* {
+    font-family: var(--font-family_gsans);
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-family_gsans);
+    font-weight: var(--font-weight);
+
+}
+
+.borders {
+    border: 1px solid;
+    border-color: var(--border-hide);
+
+}
+
+.hide_it{
+    display: none !important;
+}
+.navbar {
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    background-color: var(--bg-color);
+    width: 100vw;
+    margin-top: -8px;
+
+}
+
+.left {
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.left img {
+    width: 35px;
+}
+
+.left p {
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.left p>sup {
+    font-size: 13px;
+    color: gray;
+}
+
+.left>i {
+    font-size: 25px;
+    padding: 0px 12px;
+    cursor: pointer;
+
+}
+
+.left>i:hover {
+    background-color: rgba(128, 128, 128, 0.669);
+    padding: 15px;
+    border-radius: 50%;
+}
+
+.middle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+}
+
+.middle .searchText {
+    border: 1px solid rgb(51, 51, 51);
+
+    border-radius: 30px 0px 0px 30px;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-size: 15px;
+    font-weight: 600;
+    padding: 8px;
+    width: 80%;
+    max-width: 450px;
+    font-family: var(--font-family_gsans);
+
+
+}
+
+.middle>input+button {
+    border: 1px;
+    padding: 5px;
+    margin-left: -2px;
+
+    border-radius: 0px 30px 30px 0;
+    font-size: 22px;
+    padding-left: 23px;
+    padding-right: 20px;
+    background-color: hsla(0, 0%, 100%, .08);
+    color: white;
+    cursor: pointer;
+}
+.middle>input+button:hover{
+    background-color: var(--button-hover-color) ;
+}
+
+.middle>input+button+button {
+    border: 1px solid transparent;
+    background-color: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+.middle>input+button+button>i {
+    padding: 0px;
+    margin: 0px;
+    border: 1px ;
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 18px;
+    background-color: hsla(0, 0%, 100%, .08);
+
+}
+.middle>input+button+button>i:hover{
+    background-color: var(--button-hover-color);
+}
+
+.right {
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    padding-right: 30px;
+}
+
+.right>div {
+    display: flex;
+    cursor: pointer;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 50px;
+    align-items: center;
+}
+
+.right>div:hover {
+    background-color: rgba(128, 128, 128, 0.669);
+}
+
+.right>div>i {
+    font-size: 17px;
+}
+
+.right>div>p {
+    padding: 0px;
+    margin-left: -7px;
+}
+
+.right i {
+    font-size: 27px;
+    margin: 10px;
+}
+
+
+
+.mainbody {
+    height: calc(100vh - 90px);
+    padding-top: 60px;
+    display: flex;
+
+}
+
+.mainbody .main_left {
+    margin-right: 10px;
+    width: 550px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+
+}
+
+.sidebar1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sidebar1_inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 5px;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 10px;
+    padding: 5px 0px;
+}
+
+.sidebar1_inner:hover {
+    background-color: rgba(128, 128, 128, 0.669);
+}
+
+.sidebar1_inner>i {
+    font-size: 28px;
+}
+
+.sidebar1_inner>p {
+    font-size: 11px;
+}
+
+.sidebar2{
+    min-width: 250px;
+    z-index: 9999;
+    padding-left: 10px;
+}
+.sidebar2 hr{
+    background-color: gray;
+    color: gray;
+    border: 1px solid  rgb(61, 61, 61);
+}
+.sidebar2 .sidebar1_inner{
+    display: flex;
+    flex-direction: row;
+    background-color: var(--bg-color);
+    padding: 5px;
+}
+.sidebar2 .sidebar1_inner>i {
+    margin-right: 10px;
+}
+.sidebar2 .sidebar1_inner>p{
+    font-size: 13px;
+}
+.sidebar2 .sidebar1_inner:hover{
+   background-color: var(--button-hover-color);
+}
+.subs_inner{
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    cursor: pointer;
+
+}
+.subs_inner i {
+    font-size: 24px;
+    margin-right:25px ;
+
+}
+.subs_inner p{
+    font-size: 14px !important;
+} 
+.sidebar2 .subs_inner:hover{
+    background-color: var(--button-hover-color);
+    border-radius:10px ;
+}
+
+.categories {}
+
+.categories button {
+    border: 1px solid transparent;
+    padding: 6px;
+    background-color: var(--button-bg);
+    color: var(--button-color);
+    margin:2px 1px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.categories button:hover{
+    background-color: var(--button-hover-color);
+}
+
+.content {
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+
+.card {
+    padding: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 5px;
+}
+.card:hover{
+    background-color: rgb(35, 35, 55);
+}
+
+.card>img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.card p {
+    margin: 3px;
+}
+
+.card>img+p {
+    font-size: 15px;
+}
+
+.card>img+p+p {
+    font-size: 13px;
+    font-weight: 100;
+    color: gray;
+}
+
+.card>img+p+p+p {
+    font-size: 14px;
+    font-weight: 100;
+    color: gray;
+}
